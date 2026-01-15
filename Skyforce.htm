@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Stemplify Drone Wars – SKYforce</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<style>
+  body { font-family: 'Poppins', sans-serif; margin:0; padding:0; background:#fdf6f0; color:#333; }
+  header { background:#A3D2CA; padding:20px; display:flex; align-items:center; flex-wrap:wrap; }
+  header img { height:60px; margin-right:15px; }
+  header h1 { font-size:28px; margin:0; }
+  section { padding:20px; margin:10px auto; max-width:1000px; background:#fff; border-radius:12px; box-shadow:0 4px 8px rgba(0,0,0,0.1); }
+  section h2 { color:#056676; }
+  .drones, .sponsors, .contact { display:flex; flex-wrap:wrap; gap:15px; justify-content:center; margin-top:15px; }
+  .drones img, .sponsors img, .contact img { max-width:200px; border-radius:12px; }
+  a { text-decoration:none; color:#056676; font-weight:600; display:flex; align-items:center; gap:8px; }
+  footer { text-align:center; padding:10px; background:#A3D2CA; color:#fff; margin-top:20px; }
+  canvas { max-width:100%; margin:15px auto; }
+  #qnaBox { display:flex; flex-direction:column; gap:10px; }
+  #qnaBox input, #qnaBox button { padding:10px; font-size:16px; border-radius:8px; border:1px solid #ccc; }
+  #qnaBox button { background:#056676; color:#fff; border:none; cursor:pointer; }
+  #answer { background:#f0f4f3; padding:10px; border-radius:8px; min-height:50px; }
+</style>
+</head>
+<body>
+
+<header>
+  <img src="images/skyforce_logo.png" alt="Skyforce Logo">
+  <h1>Stemplify Drone Wars – SKYforce</h1>
+</header>
+
+<section>
+  <h2>Slide 1 – Title Slide</h2>
+  <p>Good morning respected judges and teachers. We are here to present our Stemplify project on Smart Agriculture Drones. We are a team of four young innovators, and our goal is to use technology to help farmers. Agriculture is the backbone of our country, but farmers still face many problems. Through our project, we aim to make farming safer, smarter, and more efficient.</p>
+</section>
+
+<section>
+  <h2>Slide 2 – About Our Team</h2>
+  <p><strong>Shreyanshree Nayak:</strong> Team Leader/Manager. Role: planning, coordination, presentation.</p>
+  <p><strong>Priyanshi Kar:</strong> Assembler and Drone Working Manager</p>
+  <p><strong>Kanishka Pawar:</strong> Drone Designer</p>
+  <p><strong>Azwa Shaikh:</strong> Social Media Manager</p>
+</section>
+
+<section>
+  <h2>Slide 3 – Problem in Agriculture</h2>
+  <p>Farmers often spray pesticides manually. This is dangerous because chemicals can harm their health. It also takes a lot of time and effort, and the spraying is not always even. Due to this, crops may not grow properly, and farmers face losses.</p>
+</section>
+
+<section>
+  <h2>Slide 4 – Our Solution</h2>
+  <p>We designed a smart agriculture drone. This drone can spray pesticides from the air, without farmers touching chemicals. It saves time, reduces health risks, and improves farming efficiency.</p>
+</section>
+
+<section>
+  <h2>Slide 5 – Why Drones?</h2>
+  <p>Drones are fast, accurate, and reliable. They can cover large areas in less time and use less water and chemicals. That is why drones are a smart solution for modern farming.</p>
+</section>
+
+<section>
+  <h2>Slide 6 – Drone Design</h2>
+  <p>The drone has a lightweight frame, motors, propellers, a battery, and a spray tank. The design helps the drone stay stable while flying and spraying crops evenly.</p>
+</section>
+
+<section>
+  <h2>Slide 7 – How the Drone Works</h2>
+  <p>The drone takes off, flies at a fixed height, sprays pesticides evenly, and then lands safely. It can complete work much faster than manual spraying.</p>
+</section>
+
+<section>
+  <h2>Drone Images</h2>
+  <div class="drones">
+    <img src="images/drone1.jpg" alt="Drone Close-up">
+    <img src="images/drone2.jpg" alt="Drone Flying">
+    <img src="images/drone3.jpg" alt="Drone Spraying Pesticide">
+  </div>
+</section>
+
+<section>
+  <h2>Slide 8 – Graph: Time Saved</h2>
+  <canvas id="barChart"></canvas>
+</section>
+
+<section>
+  <h2>Slide 9 – Graph: Water Usage</h2>
+  <canvas id="pieChart"></canvas>
+</section>
+
+<section>
+  <h2>Slide 10 – Benefits to Farmers</h2>
+  <p>Our drone helps farmers in many ways. It reduces health risks, saves money, saves time, and improves crop yield. Most importantly, it makes farming easier and safer.</p>
+</section>
+
+<section>
+  <h2>Slide 11 – Environmental Impact</h2>
+  <p>Less chemical wastage means less soil and water pollution. Through social media, we can spread awareness about smart and eco-friendly farming.</p>
+</section>
+
+<section>
+  <h2>Slide 12 – Sponsors</h2>
+  <div class="sponsors">
+    <img src="images/upl.png" alt="UPL Logo">
+    <img src="images/godrej.png" alt="Godrej Agrovet Logo">
+  </div>
+</section>
+
+<section>
+  <h2>Slide 13 – Future Innovations</h2>
+  <p>We plan to add AI sensors, live crop monitoring, and mobile app control. Our vision is to bring smart technology directly to farmers.</p>
+</section>
+
+<section>
+  <h2>Slide 14 – Conclusion</h2>
+  <p>Our smart agriculture drone is not just a machine. It is a helping hand for farmers. Technology should serve those who feed the nation.</p>
+</section>
+
+<section>
+  <h2>Slide 15 – Thank You</h2>
+  <p>Thank you for giving us this opportunity. We will be happy to answer your questions.</p>
+</section>
+
+<section>
+  <h2>Contact & Social</h2>
+  <div class="contact">
+    <a href="https://instagram.com/skyfoce_drones" target="_blank">
+      <img src="images/instagram.png" alt="Instagram"> @skyfoce_drones
+    </a>
+    <a href="mailto:skyforce4ssf@gmail.com" target="_blank">
+      <img src="images/gmail.png" alt="Gmail"> skyforce4ssf@gmail.com
+    </a>
+  </div>
+</section>
+
+<section>
+  <h2>Ask a Question</h2>
+  <div id="qnaBox">
+    <input type="text" id="question" placeholder="Ask about the project...">
+    <button onclick="answerQuestion()">Ask</button>
+    <div id="answer"></div>
+  </div>
+</section>
+
+<section>
+  <h2>Presentation Link</h2>
+  <a href="YOUR_PPT_LINK_HERE" target="_blank">Click here to view our presentation</a>
+</section>
+
+<footer>
+  © SKYforce | Stemplify Drone Wars
+</footer>
+
+<script>
+  // Charts
+  const barCtx = document.getElementById('barChart').getContext('2d');
+  const barChart = new Chart(barCtx, {
+    type: 'bar',
+    data: {
+      labels: ['Manual Spraying', 'Drone Spraying'],
+      datasets: [{ label: 'Time Saved (Hours)', data: [10, 3], backgroundColor: ['#F28AB2', '#056676'] }]
+    },
+    options: { responsive:true, plugins:{legend:{display:false}} }
+  });
+
+  const pieCtx = document.getElementById('pieChart').getContext('2d');
+  const pieChart = new Chart(pieCtx, {
+    type: 'pie',
+    data: {
+      labels: ['Manual Spraying', 'Drone Spraying'],
+      datasets: [{ data: [100, 60], backgroundColor:['#A3D2CA','#F28AB2'] }]
+    },
+    options:{responsive:true}
+  });
+
+  // Simple AI Q&A
+  function answerQuestion() {
+    const q = document.getElementById('question').value.toLowerCase();
+    let a = "Sorry, I don't know the answer.";
+    if(q.includes("problem")) a = "Farmers face dangers and time loss spraying pesticides manually.";
+    else if(q.includes("solution")) a = "Our smart drone sprays pesticides safely and efficiently.";
+    else if(q.includes("drone work")) a = "The drone flies at a fixed height and sprays chemicals evenly over crops.";
+    else if(q.includes("future")) a = "Future innovations include AI sensors, live crop monitoring, and mobile app control.";
+    else if(q.includes("sponsors")) a = "Our sponsors are UPL Ltd and Godrej Agrovet.";
+    document.getElementById('answer').innerText = a;
+  }
+</script>
+
+</body>
+</html>
